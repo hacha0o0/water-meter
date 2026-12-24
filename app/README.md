@@ -56,3 +56,4 @@ APK 输出：`app\build\outputs\apk\debug\app-debug.apk`
 
 ## 注意
 
+- 仅用于个人合法使用自己有权使用的设备。
