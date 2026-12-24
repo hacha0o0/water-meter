@@ -1,7 +1,6 @@
 # 水控表 BLE 客户端（Android + Windows PC）
 
-“智能水控系统”水表控制端的两个客户端版本，本地运行、不联网、不登录。
-协议来自对小程序 `wxe895a215a8311771`（v7）的反编译结果，两个客户端使用同一套 20 字节帧协议。
+启发自最不圈钱，服务器最稳定，代码bug最少，ui体验最舒服，反馈响应最快，最听取用户意见，最不封号的某小程序
 
 ## 项目结构
 
@@ -24,16 +23,7 @@
 - 开阀、关阀、结束用水、查询历史、重新握手、断开
 - 参数本地保存：用户 ID、余额、预消费、工作模式、脉冲系数、单价、阶梯价、超时、广播数据模式
 - 关闭连接时若阀门仍开启，先发送关阀帧再释放连接
-
-## 发布包
-
-预编译的 Android APK 和 Windows exe 见
-[Releases](https://github.com/q123456753212-glitch/water-meter/releases)。
-
-- Windows 安装版：`WaterMeter-1.0.0-setup.exe`
-- Windows 绿色版：`WaterMeter-1.0.0-portable-windows-x64.zip`
-- Android 调试版：`water_meter-1.0.0-debug.apk`
-
+- 
 ## 协议速查
 
 `[03][cmd][16 字节密文载荷][CRC16 lo][CRC hi]`（20 字节帧）
